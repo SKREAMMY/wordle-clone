@@ -35,5 +35,8 @@ export function evaluateGuess(guess: string, secret: string): LetterStatus[] {
         }
     }
 
+    console.log("result is ",result);
+
     return result;
 }
+
